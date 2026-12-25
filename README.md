@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Yeganeh Ezzati 👋
 
-<!--
-**YeganehEt/YeganehEt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc student in Mechatronic Engineering,
+specializing in E-Mobility at Politecnico di Torino, Italy.
 
-Here are some ideas to get you started:
+I am passionate about automotive engineering and interested
+in developing intelligent, efficient, and innovative mobility systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+- Automotive Mechatronics
+- E-Mobility and Electric Powertrains
+- Advanced Driver Assistance Systems (ADAS)
+- Automotive Control Systems
+- System Modelling and Simulation
+
+## Technical Skills
+
+- MATLAB & Simulink
+- Python
+- SOLIDWORKS
+- Altium Designer
+
+## Engineering Background
+
+- Control Systems
+- System Identification and State Estimation
+- Model Predictive Control (MPC)
+- Dynamic System Modelling
+- Engineering Simulation
+
+## Current Focus
+
+Developing my engineering skills through academic and
+personal projects while exploring emerging technologies
+in the automotive industry.
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/yeganeh-ezzati)
