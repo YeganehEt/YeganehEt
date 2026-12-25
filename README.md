@@ -13,6 +13,7 @@ in developing intelligent, efficient, and innovative mobility systems.
 - Advanced Driver Assistance Systems (ADAS)
 - Automotive Control Systems
 - System Modelling and Simulation
+- Power Electronics for E-Mobility
 
 ## Technical Skills
 
@@ -31,10 +32,17 @@ in developing intelligent, efficient, and innovative mobility systems.
 
 ## Current Focus
 
-Developing my engineering skills through academic and
-personal projects while exploring emerging technologies
-in the automotive industry.
+## Master's Thesis
 
+**Design Support and Testing of a Printed Circuit Board 
+for Short-Circuit Testing of Wide-Bandgap Power Devices**
+
+Politecnico di Torino
+
+- Wide-bandgap semiconductors (GaN and SiC)
+- Short-circuit testing of power devices
+- PCB design and development using Altium Designer
+- Power electronics and experimental validation
 ## Connect with Me
 
 [LinkedIn](https://www.linkedin.com/in/yeganeh-ezzati)
